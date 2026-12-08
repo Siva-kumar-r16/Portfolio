@@ -1,6 +1,6 @@
 # 💼 Personal Portfolio
 
-A modern, responsive personal portfolio website showcasing my projects, technical skills, achievements, and professional experience. The website is designed with a clean user interface and optimized for desktop and mobile devices.
+A modern, responsive personal portfolio website showcasing my projects, technical skills, achievements, and professional experience. The website is designed with a clean user interface and optimized for desktop and mobile devices. 
 
 ---
 
